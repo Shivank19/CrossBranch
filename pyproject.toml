@@ -1,0 +1,22 @@
+[project]
+name = "crossbranch-backend"
+version = "0.1.0"
+description = "Local ingestion and retrieval backend for Crossbranch"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "pymupdf==1.28.2",
+    "pypdf==6.10.2",
+    "numpy==2.5.3",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "sentence-transformers==6.1.0",
+    "joblib==1.6.0",
+    "groq==1.7.0",
+    "python-dotenv==1.2.4",
+    "fastapi==0.143.0",
+    "uvicorn==0.54.0",
+]
+
+[tool.crossbranch]
+corpus-root = "AD_Data/papers"
+processed-root = "AD_Data/processed"

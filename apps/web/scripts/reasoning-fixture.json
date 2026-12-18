@@ -1,0 +1,135 @@
+{
+  "engine_version": "crossbranch-v1",
+  "groups": [
+    {
+      "id": "claim_43f4b8079526",
+      "claim": "The intervention improves the measured outcome.",
+      "conclusion": "The selected findings suggest a context-dependent effect. The early-context source reports improvement; the later-context source reports no additional effect. These different conditions do not establish a direct contradiction. A matched comparison would clarify whether context explains the difference.",
+      "synthesis": "The selected findings suggest a context-dependent effect. The early-context source reports improvement; the later-context source reports no additional effect. These different conditions do not establish a direct contradiction. A matched comparison would clarify whether context explains the difference.",
+      "comparison_classification": "context-dependent",
+      "members": [
+        {
+          "finding_id": "finding_aaaaaaaaaaaaaaaaaaaa",
+          "relation": "supports",
+          "reason": "The source reports the asserted outcome in an early context.",
+          "summary": "The intervention improved the measured outcome in early context.",
+          "highlight_text": "improved the measured outcome",
+          "outcome_alignment": "direct",
+          "context_comparability": "different"
+        },
+        {
+          "finding_id": "finding_bbbbbbbbbbbbbbbbbbbb",
+          "relation": "qualifies",
+          "reason": "The later context limits the broad proposition.",
+          "summary": "The intervention had no additional effect in the later context.",
+          "highlight_text": "no additional effect",
+          "outcome_alignment": "direct",
+          "context_comparability": "different"
+        }
+      ],
+      "evidence_summary": [
+        {
+          "text": "The intervention improved the measured outcome in early context.",
+          "finding_ids": ["finding_aaaaaaaaaaaaaaaaaaaa"],
+          "highlight_text": "improved the measured outcome"
+        },
+        {
+          "text": "The intervention had no additional effect in the later context.",
+          "finding_ids": ["finding_bbbbbbbbbbbbbbbbbbbb"],
+          "highlight_text": "no additional effect"
+        }
+      ],
+      "temporal_summary": [
+        {
+          "text": "The 2010 source reports improvement in its early context; the 2020 source reports no additional effect in a different context.",
+          "finding_ids": ["finding_aaaaaaaaaaaaaaaaaaaa", "finding_bbbbbbbbbbbbbbbbbbbb"]
+        }
+      ],
+      "context_differences": ["disease_stage"],
+      "unresolved": ["Does the difference persist under matched experimental conditions?"],
+      "uncertainties": [
+        {
+          "id": "uncertainty_e8dbe9cf5e39",
+          "question": "Does the difference persist under matched experimental conditions?",
+          "explanation": "The selected sources use different contexts, preventing a matched comparison.",
+          "finding_ids": ["finding_aaaaaaaaaaaaaaaaaaaa", "finding_bbbbbbbbbbbbbbbbbbbb"],
+          "context_fields": ["disease_stage"]
+        }
+      ],
+      "research_directions": [
+        {
+          "id": "direction_e8dbe9cf5e39",
+          "uncertainty_id": "uncertainty_e8dbe9cf5e39",
+          "title": "Compare outcomes under matched conditions",
+          "rationale": "The selected sources use different contexts, preventing a matched comparison.",
+          "proposed_comparison": "Compare the two reported contexts using the same intervention and outcome measure.",
+          "finding_ids": ["finding_aaaaaaaaaaaaaaaaaaaa", "finding_bbbbbbbbbbbbbbbbbbbb"],
+          "limitation": "This is a candidate comparison within the selected evidence; broader searching is needed to assess novelty."
+        }
+      ]
+    }
+  ],
+  "limitations": ["Synthetic fixture; not scientific evidence."],
+  "generation_attempts": 1,
+  "generation_format": "json_schema",
+  "analysis_mode": "compare",
+  "question": "Synthetic question",
+  "prompt_version": "crossbranch-focus-v1",
+  "evidence": [
+    {
+      "finding_id": "finding_aaaaaaaaaaaaaaaaaaaa",
+      "paper_id": "paper_a",
+      "title": "Synthetic early-context study",
+      "authors": "Fixture Author A",
+      "year": "2010",
+      "doi": "10.9999/fixture-a",
+      "statement": "The intervention improved the measured outcome in early context.",
+      "quote": "The intervention improved the measured outcome in early context.",
+      "context": {
+        "population": "unknown",
+        "model": "unknown",
+        "disease_stage": "unknown",
+        "intervention": "unknown",
+        "method": "unknown",
+        "outcome": "unknown"
+      },
+      "evidence_type": "primary_research",
+      "review_status": "pending"
+    },
+    {
+      "finding_id": "finding_bbbbbbbbbbbbbbbbbbbb",
+      "paper_id": "paper_b",
+      "title": "Synthetic later-context study",
+      "authors": "Fixture Author B",
+      "year": "2020",
+      "doi": "10.9999/fixture-b",
+      "statement": "The intervention had no additional effect in the later context.",
+      "quote": "The intervention had no additional effect in the later context.",
+      "context": {
+        "population": "unknown",
+        "model": "unknown",
+        "disease_stage": "unknown",
+        "intervention": "unknown",
+        "method": "unknown",
+        "outcome": "unknown"
+      },
+      "evidence_type": "primary_research",
+      "review_status": "pending"
+    }
+  ],
+  "coverage": {
+    "retrieved_papers": 2,
+    "selected_papers": 2,
+    "selected_findings": 2,
+    "note": "Synthetic test fixture, not scientific evidence."
+  },
+  "analysis_contexts": [
+    {
+      "original_question": "Synthetic question",
+      "claim": "The intervention improves the measured outcome.",
+      "finding_ids": ["finding_aaaaaaaaaaaaaaaaaaaa", "finding_bbbbbbbbbbbbbbbbbbbb"],
+      "uncertainty_question": "Does the difference persist under matched experimental conditions?",
+      "proposed_comparison": "Compare the two reported contexts using the same intervention and outcome measure."
+    }
+  ]
+}

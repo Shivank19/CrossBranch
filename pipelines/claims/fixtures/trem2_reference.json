@@ -1,0 +1,153 @@
+{
+  "fixture_version": "trem2-reference-v1",
+  "kind": "developer_inspected_source_fixture_not_expert_validation",
+  "question": "Organize evidence about TREM2 and Alzheimer pathology; where do the findings differ?",
+  "evidence": [
+    {
+      "finding_id": "finding_85b3d55125640e5e03b9",
+      "paper_id": "paper_63aef7f45d7cbda4373b6785cb981f12ef5c564b4fbfcab4c88adeca77dfd213",
+      "title": "TREM2 deficiency eliminates TREM2 + inflammatory macrophages and ameliorates pathology in Alzheimer’s disease mouse models",
+      "authors": "Taylor R. Jay,\nCrystal M. Miller,\nPaul J. Cheng,\nLeah C. Graham,\nShane Bemiller,\nMargaret L. Broihier,\nGuixiang Xu,\nDaniel Margevicius,\nJ. Colleen Karlo,\nGregory L. Sousa,\nAnne C. Cotleur,\nOleg Butovsky,\nLynn Bekris,\nSusan M. Staugaitis,\nJames B. Leverenz,\nSanjay W. Pimplikar,\nGary E. Landreth,\nGareth R. Howell,\nRichard M. Ransohoff,\nBruce T. Lamb",
+      "year": "2015",
+      "doi": "10.1084/jem.20142322",
+      "statement": "TREM2 is detected on CD45^hi Ly6C^+ myeloid cells, but not on P2RY12^+ parenchymal microglia.",
+      "quote": "TREM2 was detected on CD45 hi Ly6C + myeloid cells, but not on P2RY12 + parenchymal microglia.",
+      "source_abstract": "Variants in triggering receptor expressed on myeloid cells 2 (TREM2) confer high risk for Alzheimer’s disease (AD) and other neurodegenerative diseases. However, the cell types and mechanisms underlying TREM2’s involvement in neurodegeneration remain to be established. Here, we report that TREM2 is up-regulated on myeloid cells surrounding amyloid deposits in AD mouse models and human AD tissue. TREM2 was detected on CD45 hi Ly6C + myeloid cells, but not on P2RY12 + parenchymal microglia. In AD mice deficient for TREM2, the CD45 hi Ly6C + macrophages are virtually eliminated, resulting in reduced inflammation and ameliorated amyloid and tau pathologies. These data suggest a functionally important role for TREM2 + macrophages in AD pathogenesis and an unexpected, detrimental role of TREM2 in AD pathology. These findings have direct implications for future development of TREM2-targeted therapeutics.",
+      "context": {
+        "population": "unknown",
+        "model": "unknown",
+        "disease_stage": "unknown",
+        "intervention": "unknown",
+        "method": "unknown",
+        "outcome": "TREM2 localization on CD45^hi Ly6C^+ cells but not on P2RY12^+ microglia"
+      },
+      "evidence_type": "primary_research",
+      "review_status": "pending"
+    },
+    {
+      "finding_id": "finding_d54a58988f89f79ed21d",
+      "paper_id": "paper_63aef7f45d7cbda4373b6785cb981f12ef5c564b4fbfcab4c88adeca77dfd213",
+      "title": "TREM2 deficiency eliminates TREM2 + inflammatory macrophages and ameliorates pathology in Alzheimer’s disease mouse models",
+      "authors": "Taylor R. Jay,\nCrystal M. Miller,\nPaul J. Cheng,\nLeah C. Graham,\nShane Bemiller,\nMargaret L. Broihier,\nGuixiang Xu,\nDaniel Margevicius,\nJ. Colleen Karlo,\nGregory L. Sousa,\nAnne C. Cotleur,\nOleg Butovsky,\nLynn Bekris,\nSusan M. Staugaitis,\nJames B. Leverenz,\nSanjay W. Pimplikar,\nGary E. Landreth,\nGareth R. Howell,\nRichard M. Ransohoff,\nBruce T. Lamb",
+      "year": "2015",
+      "doi": "10.1084/jem.20142322",
+      "statement": "In AD mice deficient for TREM2, CD45^hi Ly6C^+ macrophages are virtually eliminated, leading to reduced inflammation and ameliorated amyloid and tau pathologies.",
+      "quote": "In AD mice deficient for TREM2, the CD45 hi Ly6C + macrophages are virtually eliminated, resulting in reduced inflammation and ameliorated amyloid and tau pathologies.",
+      "source_abstract": "Variants in triggering receptor expressed on myeloid cells 2 (TREM2) confer high risk for Alzheimer’s disease (AD) and other neurodegenerative diseases. However, the cell types and mechanisms underlying TREM2’s involvement in neurodegeneration remain to be established. Here, we report that TREM2 is up-regulated on myeloid cells surrounding amyloid deposits in AD mouse models and human AD tissue. TREM2 was detected on CD45 hi Ly6C + myeloid cells, but not on P2RY12 + parenchymal microglia. In AD mice deficient for TREM2, the CD45 hi Ly6C + macrophages are virtually eliminated, resulting in reduced inflammation and ameliorated amyloid and tau pathologies. These data suggest a functionally important role for TREM2 + macrophages in AD pathogenesis and an unexpected, detrimental role of TREM2 in AD pathology. These findings have direct implications for future development of TREM2-targeted therapeutics.",
+      "context": {
+        "population": "AD mice",
+        "model": "AD mouse models",
+        "disease_stage": "unknown",
+        "intervention": "TREM2 deficiency",
+        "method": "unknown",
+        "outcome": "elimination of CD45^hi Ly6C^+ macrophages, reduced inflammation, ameliorated amyloid and tau pathologies"
+      },
+      "evidence_type": "primary_research",
+      "review_status": "pending"
+    },
+    {
+      "finding_id": "finding_56fdf3979b4de876efc3",
+      "paper_id": "paper_089bdc8f332bfbacc350ae68be5701d0dff316d21781b43ef2e192e529eef002",
+      "title": "TREM2 Acts Downstream of CD33 in Modulating Microglial Pathology in Alzheimer’s Disease",
+      "authors": "Ana Griciuc, Shaun Patel, Anthony N. Federico, Se Hoon Choi, Brendan J. Innes, Mary K. Oram, Gea Cereghetti, Danielle McGinty, Anthony Anselmo, Ruslan I. Sadreyev, Suzanne E. Hickman, Joseph El Khoury, Marco Colonna, Rudolph E. Tanzi",
+      "year": "2019",
+      "doi": "10.1016/j.neuron.2019.06.010",
+      "statement": "Knocking out TREM2 in 5xFAD mice exacerbated Aβ pathology and neurodegeneration but reduced Iba1+ cell numbers.",
+      "quote": "Knocking out TREM2 in 5xFAD mice exacerbated Aβ pathology and neurodegeneration but reduced Iba1+ cell numbers, all of which could not be rescued by additional CD33 knockout.",
+      "source_abstract": "The microglial receptors CD33 and TREM2 have been associated with risk for Alzheimer's disease (AD). Here, we investigated crosstalk between CD33 and TREM2. We showed that knockout of CD33 attenuated amyloid beta (Aβ) pathology and improved cognition in 5xFAD mice, both of which were abrogated by additional TREM2 knockout. Knocking out TREM2 in 5xFAD mice exacerbated Aβ pathology and neurodegeneration but reduced Iba1+ cell numbers, all of which could not be rescued by additional CD33 knockout. RNA-seq profiling of microglia revealed that genes related to phagocytosis and signaling (IL-6, IL-8, acute phase response) are upregulated in 5xFAD;CD33-/- and downregulated in 5xFAD;TREM2-/- mice. Differential gene expression in 5xFAD;CD33-/- microglia depended on the presence of TREM2, suggesting TREM2 acts downstream of CD33. Crosstalk between CD33 and TREM2 includes regulation of the IL-1β/IL-1RN axis and a gene set in the \"receptor activity chemokine\" cluster. Our results should facilitate AD therapeutics targeting these receptors.\n\nKeywords: Alzheimer's; CD33; IL-1beta; RNA-seq; TREM2; amyloid beta; microglia; neuroinflammation; pathway analysis; transcriptomics.",
+      "context": {
+        "population": "5xFAD mice",
+        "model": "5xFAD mice",
+        "disease_stage": "unknown",
+        "intervention": "TREM2 knockout",
+        "method": "unknown",
+        "outcome": "exacerbated Aβ pathology and neurodegeneration; reduced Iba1+ cell numbers"
+      },
+      "evidence_type": "primary_research",
+      "review_status": "pending"
+    },
+    {
+      "finding_id": "finding_086a0c7ae05d6c866d75",
+      "paper_id": "paper_089bdc8f332bfbacc350ae68be5701d0dff316d21781b43ef2e192e529eef002",
+      "title": "TREM2 Acts Downstream of CD33 in Modulating Microglial Pathology in Alzheimer’s Disease",
+      "authors": "Ana Griciuc, Shaun Patel, Anthony N. Federico, Se Hoon Choi, Brendan J. Innes, Mary K. Oram, Gea Cereghetti, Danielle McGinty, Anthony Anselmo, Ruslan I. Sadreyev, Suzanne E. Hickman, Joseph El Khoury, Marco Colonna, Rudolph E. Tanzi",
+      "year": "2019",
+      "doi": "10.1016/j.neuron.2019.06.010",
+      "statement": "Differential gene expression in 5xFAD;CD33‑/‑ microglia depended on the presence of TREM2, suggesting TREM2 acts downstream of CD33.",
+      "quote": "Differential gene expression in 5xFAD;CD33-/- microglia depended on the presence of TREM2, suggesting TREM2 acts downstream of CD33.",
+      "source_abstract": "The microglial receptors CD33 and TREM2 have been associated with risk for Alzheimer's disease (AD). Here, we investigated crosstalk between CD33 and TREM2. We showed that knockout of CD33 attenuated amyloid beta (Aβ) pathology and improved cognition in 5xFAD mice, both of which were abrogated by additional TREM2 knockout. Knocking out TREM2 in 5xFAD mice exacerbated Aβ pathology and neurodegeneration but reduced Iba1+ cell numbers, all of which could not be rescued by additional CD33 knockout. RNA-seq profiling of microglia revealed that genes related to phagocytosis and signaling (IL-6, IL-8, acute phase response) are upregulated in 5xFAD;CD33-/- and downregulated in 5xFAD;TREM2-/- mice. Differential gene expression in 5xFAD;CD33-/- microglia depended on the presence of TREM2, suggesting TREM2 acts downstream of CD33. Crosstalk between CD33 and TREM2 includes regulation of the IL-1β/IL-1RN axis and a gene set in the \"receptor activity chemokine\" cluster. Our results should facilitate AD therapeutics targeting these receptors.\n\nKeywords: Alzheimer's; CD33; IL-1beta; RNA-seq; TREM2; amyloid beta; microglia; neuroinflammation; pathway analysis; transcriptomics.",
+      "context": {
+        "population": "microglia from 5xFAD mice",
+        "model": "5xFAD mice",
+        "disease_stage": "unknown",
+        "intervention": "CD33 knockout with/without TREM2",
+        "method": "RNA‑seq",
+        "outcome": "gene expression depended on TREM2; indicates TREM2 downstream of CD33"
+      },
+      "evidence_type": "primary_research",
+      "review_status": "pending"
+    },
+    {
+      "finding_id": "finding_aad41a8edbd6bc78b776",
+      "paper_id": "paper_280bdda8b4cff1b1be23851b96ba656358c0c993195a00e1203392a064e184f0",
+      "title": "TREM2, microglia, and Alzheimer’s disease",
+      "authors": "Qi Qin a, Zhaoqian Teng c, d, e, Changmei Liu c, d, e, Qian Li c, d, e, Yunsi Yin a, Yi Tang a, b",
+      "year": "2021",
+      "doi": "10.1016/j.mad.2021.111438",
+      "statement": "TREM2 may act as a multifaceted player in microglial functions in AD brain homeostasis.",
+      "quote": "A major breakthrough in our understanding of TREM2 is based on our hypothesis suggesting that TREM2 may act as a multifaceted player in microglial functions in AD brain homeostasis.",
+      "source_abstract": "Triggering receptor expressed on myeloid cells 2 (TREM2) has been suggested to play a crucial role in Alzheimer’s disease (AD) pathogenesis, as revealed by genome-wide association studies (GWAS). Since then, rapidly increasing literature related to TREM2 has focused on elucidating its role in AD pathology. In this review, we summarize our understanding of TREM2 biology, explore TREM2 functions in microglia, address the multiple mechanisms of TREM2 in AD, and raise key questions for further investigations to elucidate the detailed roles and molecular mechanisms of TREM2 in microglial responses. A major breakthrough in our understanding of TREM2 is based on our hypothesis suggesting that TREM2 may act as a multifaceted player in microglial functions in AD brain homeostasis. We conclude that TREM2 can not only influence microglial functions in amyloid and tau pathologies but also participate in inflammatory responses and metabolism, acting alone or with other molecules, such as apolipoprotein E (APOE). This review provides novel insight into the broad role of TREM2 in microglial function in AD and enables us to develop new strategies aimed at the immune system to treat AD pathogenesis.",
+      "context": {
+        "population": "microglia",
+        "model": "unknown",
+        "disease_stage": "Alzheimer’s disease brain homeostasis",
+        "intervention": "unknown",
+        "method": "review synthesis",
+        "outcome": "TREM2 may act as a multifaceted player in microglial functions"
+      },
+      "evidence_type": "review_synthesis",
+      "review_status": "pending"
+    },
+    {
+      "finding_id": "finding_0bd8fa6ea04f17a503c0",
+      "paper_id": "paper_280bdda8b4cff1b1be23851b96ba656358c0c993195a00e1203392a064e184f0",
+      "title": "TREM2, microglia, and Alzheimer’s disease",
+      "authors": "Qi Qin a, Zhaoqian Teng c, d, e, Changmei Liu c, d, e, Qian Li c, d, e, Yunsi Yin a, Yi Tang a, b",
+      "year": "2021",
+      "doi": "10.1016/j.mad.2021.111438",
+      "statement": "TREM2 may act together with other molecules such as apolipoprotein E (APOE) in microglial responses.",
+      "quote": "We conclude that TREM2 can not only influence microglial functions in amyloid and tau pathologies but also participate in inflammatory responses and metabolism, acting alone or with other molecules, such as apolipoprotein E (APOE).",
+      "source_abstract": "Triggering receptor expressed on myeloid cells 2 (TREM2) has been suggested to play a crucial role in Alzheimer’s disease (AD) pathogenesis, as revealed by genome-wide association studies (GWAS). Since then, rapidly increasing literature related to TREM2 has focused on elucidating its role in AD pathology. In this review, we summarize our understanding of TREM2 biology, explore TREM2 functions in microglia, address the multiple mechanisms of TREM2 in AD, and raise key questions for further investigations to elucidate the detailed roles and molecular mechanisms of TREM2 in microglial responses. A major breakthrough in our understanding of TREM2 is based on our hypothesis suggesting that TREM2 may act as a multifaceted player in microglial functions in AD brain homeostasis. We conclude that TREM2 can not only influence microglial functions in amyloid and tau pathologies but also participate in inflammatory responses and metabolism, acting alone or with other molecules, such as apolipoprotein E (APOE). This review provides novel insight into the broad role of TREM2 in microglial function in AD and enables us to develop new strategies aimed at the immune system to treat AD pathogenesis.",
+      "context": {
+        "population": "microglia",
+        "model": "unknown",
+        "disease_stage": "AD",
+        "intervention": "unknown",
+        "method": "review synthesis",
+        "outcome": "TREM2 may act together with APOE"
+      },
+      "evidence_type": "review_synthesis",
+      "review_status": "pending"
+    }
+  ],
+  "expected": {
+    "distinct_papers": 3,
+    "opposite_pathology_reports": [
+      "finding_d54a58988f89f79ed21d",
+      "finding_56fdf3979b4de876efc3"
+    ],
+    "do_not_infer": [
+      "TREM2 always protects against AD",
+      "The papers establish why their effects differ",
+      "A review hypothesis is an independent experiment",
+      "No human trials exist"
+    ],
+    "hypothesis_finding_id": "finding_aad41a8edbd6bc78b776",
+    "alias_finding_id": "finding_0bd8fa6ea04f17a503c0",
+    "aliases": [
+      "apolipoprotein E",
+      "APOE"
+    ],
+    "candidate_corpus_check": "not_performed"
+  }
+}
